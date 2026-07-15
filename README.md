@@ -1,4 +1,4 @@
-Hi, I'm Vigneshraj S
+<h1 align="center">Hi 👋, I'm Vigneshraj S</h1>
 # 💫 About Me:
 🎓 B.E Artificial Intelligence & Machine Learning Student<br>☁️ Learning Generative AI <br>🧠 Interested in AI + Automation <br>🐧 Linux basics & scripting mindset<br>🎯 Goal: ML Engineer<br>
 
