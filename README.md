@@ -1,3 +1,4 @@
+Hi, I'm Vigneshraj S
 # 💫 About Me:
 🎓 B.E Artificial Intelligence & Machine Learning Student<br>☁️ Learning Generative AI <br>🧠 Interested in AI + Automation <br>🐧 Linux basics & scripting mindset<br>🎯 Goal: ML Engineer<br>
 
@@ -12,10 +13,5 @@
 ![](https://streak-stats.demolab.com/?user=vigneshraj2122&theme=onedark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=vigneshraj2122&theme=onedark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vigneshraj2122&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-[![](https://komarev.com/ghpvc/?username=vigneshraj2122&icon=0&color=1)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
